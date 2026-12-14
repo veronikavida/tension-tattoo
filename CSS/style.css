@@ -1,0 +1,388 @@
+.meni{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: white;
+    color: darkred;
+    font-family: Arial, Helvetica, sans-serif;
+    opacity: 80%;
+    margin: 0px;
+}
+.logo{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 60px;
+    font-weight: bold;
+}
+.meni ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.meni li{
+    padding: 15px 65px;
+}
+.meni a{
+    text-decoration: none;
+    color: darkred;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 27px;
+    transition: 0.5s;
+}
+.meni a:hover{
+    font-size: 37px;
+}
+#pozadina{
+    background-image: url("../images/slika13.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 756px;
+}
+.pocetna{
+    text-align: center;
+}
+.pocetna h1{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 55px;
+    color: white;
+    text-align: center;
+    bottom: 0px;
+    position: relative;
+    top: 50px;
+    opacity: 90;
+    text-shadow: 8px 4px 4px #292928;
+}
+#slogan{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+    color: white;
+    position: relative;
+    top: 70px;
+    opacity: 80%;
+}
+.dugme{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+    color: silver;
+    text-decoration: none;
+    background-color: #424241;
+    border-radius: 30px;
+    position: relative;
+    top: 550px;
+    padding: 25px;
+    animation: fadeIn 1s ease-in;
+    transition: 0.4s;
+}
+
+@keyframes fadeIn {
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+.dugme:hover{
+    background-color: silver;
+    color: #424241;
+    cursor: pointer;
+}
+body{
+    background-color: whitesmoke;
+}
+.slike{
+    display: flex;
+    justify-content: center;
+}
+.slike img{
+    width: 400px;
+    height: 400px;
+    margin: 80px 15px;
+    border: 6px solid #424241;
+    border-radius: 10px;
+    padding: 5px;
+    filter: saturate(0%);
+    transition: 0.5s;
+}
+.slike img:hover{
+    width: 500px;
+    height: 500px;
+    margin: 90px 25px;
+    padding: 15px;
+    filter: saturate(100%);
+}
+.pocetna{
+    height: 900px;
+    text-align: center;
+}
+.onama h2{
+    text-align: center;
+    font-size: 55px;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+}
+.onama p{
+    text-align: center;
+    padding: 70px;
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+    color: black;
+}
+footer{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    color: darkred;
+    background-color: lightgrey;
+    opacity: 80%;
+    margin: 15px 0px;
+    padding: 10px 20px;
+}
+footer p{
+    display: inline-block;
+    padding: 0px 40px;
+    margin: 30px 30px;
+}
+.logofooter{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 60px;
+    font-weight: bold;
+    text-align: center;
+    margin: 30px 30px;
+}
+#pozadina2{
+    background-image: url(../images/slika7.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 756px;
+}
+.cenovnik h1{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 55px;
+    color: white;
+    text-align: center;
+    bottom: 0px;
+    position: relative;
+    top: 50px;
+    opacity: 90%;
+    background-color: #bdad99;
+    border-radius: 50px;
+    width: 300px;
+    margin: 10px auto;
+    padding: 20px 20px;
+}
+.galerija{
+    display: flex;
+    gap: 16px;
+    padding: 0px 24px;
+}
+.galerija img{
+    flex: 1;
+    min-width: 0px;
+    height: 650px;
+    object-fit: cover;
+    border-radius: 14px;
+    display: block;
+}
+.naslovi h2{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 55px;
+    background-color: #292928;
+    text-align: center;
+    bottom: 0px;
+    position: relative;
+    top: 50px;
+    opacity: 90%;
+    color: white;
+    border-radius: 50px;
+    width: 600px;
+    margin: 0px auto;
+    padding: 10px 5px;
+    margin-bottom: 140px;
+    text-decoration: underline;
+}
+.form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.form form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #424241;
+    padding: 20px 20px;
+    border-radius: 20px;
+    animation: fadeIn 1.5s ease-in;
+}
+@keyframes fadeIn {
+    form{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+.form button{
+    color: white;
+    background-color: darkred;
+    width: 200px;
+    height: 50px;
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+    margin-top: 20px;
+    border-radius: 20px;
+    transition: 0.5s;
+    text-align: center;
+}
+.form button:hover{
+    width: 250px;
+    height: 100px;
+    border-radius: 40px;
+    font-size: 50px;
+    margin-bottom: 60px;
+    cursor: pointer;
+}
+.form input{
+    width: 350px;
+    height: 40px;
+    font-size: 20px;
+    padding: 5px 10px;
+    margin: 8px;
+    text-align: center;
+}
+.sekcija{
+    background-color: #424241;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 60px;
+}
+.kontakt{
+    color: lightgray;
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 15 px 0;
+}
+.slika15{
+    width: 450px;
+    height: 450px;
+    display: block;
+    filter: saturate(0%);
+    transition: 2s;
+}
+.slika15:hover{
+    width: 550px;
+    height: 550px;
+    filter: saturate(100%);
+    border-radius: 40px;
+}
+.forma-naslov{
+    color: white;
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 10px 12px 10px;
+    text-align: center;
+}
+.kontakt-naslov {
+    color: white;
+    font-size: 42px;
+    font-family: 'Times New Roman', Times, serif;
+    text-transform: uppercase;
+}
+@media screen and (max-width: 768;) {
+    .meni{
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        padding: 15px;
+    }
+    .logo{
+        font-size: 35px;
+        text-align: left;
+        margin-bottom: 15px;
+    }
+    .meni ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    .meni li {
+        padding: 10px;
+    }
+    .meni a {
+        font-size: 20px;
+    }
+    .meni a:hover {
+        font-size: 22px;
+    }
+    #pozadina {
+        height: 750px;
+        background-image: url("../images/slika13.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center center;
+    }
+    .pocetna {
+        height: 600px;
+    }
+    .pocetna h1{
+        font-size: 32px;
+        padding: 0 10px;
+    }
+    #slogan{
+        font-size: 20px;
+        padding: 0 10px;
+    }
+    .dugme {
+        top: 330px;
+        font-size: 18px;
+        padding: 15px;
+    }
+    .onama h2{
+        font-size: 30px;
+        margin-top: 0;
+        width: 200px;
+    }
+    .onama p {
+        font-size: 17px;
+        padding: 20px;
+    }
+    .slike{
+        flex-direction: column;
+        align-items: center;
+    }
+    .slike img{
+        width: 85%;
+        height: auto;
+        margin: 15px 0;
+    }
+    .slike img:hover{
+        width: 90%;
+        height: auto;
+        margin: 15px 0;
+        padding: 5px;
+    }
+    footer{
+        padding: 15px;
+    }
+    footer p{
+        display: block;
+        padding: 5px;
+        margin: 10px;
+        font-size: 16px;
+    }
+    .logofooter{
+        font-size: 35px;
+        margin: 20px 0;
+    }
+    #pozadina2{
+        background-image: url(../images/slika7.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        height: 756px;
+    }
+}
